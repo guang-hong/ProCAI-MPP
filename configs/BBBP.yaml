@@ -1,0 +1,14 @@
+dataset: BBBP
+train:
+  epoch: 100
+  batch_size: 32
+  iterate: 5
+  lr_1d_feat: 0.0001
+  lr_2d_feat: 0.0001
+  lr_pred: 0.0001
+  weight_decay_1d: 0.00001
+  weight_decay_2d: 0.00001
+  weight_decay_pred: 0.0001
+  dropout_1d: 0.2
+  dropout_2d: 0.2
+  fusion_dropout: 0.1

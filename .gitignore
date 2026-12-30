@@ -1,0 +1,36 @@
+# Environments, packaging and editors
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Data, pretrained weights and generated outputs
+dataset/
+datasets/
+data/
+model_weight/
+saved_model/
+runs/
+checkpoint*/
+log/
+*.log
+*.out
+*.err
+*.pt
+*.pth
+*.pkl
+*.sdf
+*.csv
+!benchmark_results.csv
+*.csv.gz
+*.zip
+*.tar.gz
+slurm-*

@@ -1,0 +1,74 @@
+{
+  "BBBP": {
+    "archive": "3efe483a096269cdd81e2a55028d92149a8dfc8262a287e71c929e723d75f13c",
+    "files": {
+      "mapping/mol.csv.gz": "7ec2b3b15450d30547e0f9ce2e17d1ba88f43f71e2a5a4e9df69bbb03c34c5c7",
+      "split/scaffold/train.csv.gz": "e1ae77b817d05b63af3ec5aa7ab1e170ebebc0849cb7712fe11b29a48999cc75",
+      "split/scaffold/valid.csv.gz": "0b20d30453c99a703a672e0c023bea9e198315db3c92c094cfc610b9853b8ca6",
+      "split/scaffold/test.csv.gz": "2561d4164f8e33163d6484bcce005578b7a3de3b00b4630c072bf56219a21451"
+    }
+  },
+  "BACE": {
+    "archive": "583b20e86641ca83e7f94b44bfd1cb43e42d50e391b868c77fce77eb504fd5b1",
+    "files": {
+      "mapping/mol.csv.gz": "7a7aed697887bbd1ddcca1aa9e83d069d39e09d800e5961d20b80f1704ba86b5",
+      "split/scaffold/train.csv.gz": "5f20fb296650872fc91d8af37ed3afdd6d4cd32b52e53763d543bf1b6aa89b26",
+      "split/scaffold/valid.csv.gz": "f06cb03da9a5f5609c4600f1e01148eb54779351086aede3305643335657bd66",
+      "split/scaffold/test.csv.gz": "8e6ede054b28f5953912996c1d59c0d8b0c7ef252b3f2679c251d205c8438755"
+    }
+  },
+  "clintox": {
+    "archive": "e8543bef79ff954f3ae54eba8c4e37bfef272446b52df075d7e8a250629d2621",
+    "files": {
+      "mapping/mol.csv.gz": "1efc3cf50b479b048dbaf8349f2ebed4feb948319a9df18efc16a95f491faf81",
+      "split/scaffold/train.csv.gz": "2deab25e0f58996415ce4c5779d50b28c8bf66d1eb075c6b52fd70b7730beea7",
+      "split/scaffold/valid.csv.gz": "c701bb0497224d32344af412fd568ff59703d6a865215d95d6365ab60a9c5283",
+      "split/scaffold/test.csv.gz": "0e451f59b60c41ff23caaf251fe25223578a218340c5636da481d2c7a545daa8"
+    }
+  },
+  "sider": {
+    "archive": "5fdaf028c2b42a309acb7257021820c49a3cd3b7c485b8bdff7215e351a3a6bf",
+    "files": {
+      "mapping/mol.csv.gz": "b3cb8c34c69eef15a212771a6e333ff62c67ee11a72433a6ffc3ca1dace787f5",
+      "split/scaffold/train.csv.gz": "7c139dce4a651ddb22a38d53196c9aa827d6d06a6ba22094dfe36897e4c26bc3",
+      "split/scaffold/valid.csv.gz": "f50d8d6234ab1f295e8de9e979336abc3c3101825a1a71ebff3422d77d4cf3e9",
+      "split/scaffold/test.csv.gz": "b2b05439236132ba8a79edb740d965d46f429f4c6ba305f6468fecfa677c5d35"
+    }
+  },
+  "TOX21": {
+    "archive": "eaad73ff1a4f77674b7e0c5f545a708ce2de74e39b8edb69070166e42ed21a33",
+    "files": {
+      "mapping/mol.csv.gz": "c01302cf010fb0cef1228e5a56e7800252614ee4d92f52d3560a42f0e047f921",
+      "split/scaffold/train.csv.gz": "40de2ee3e986415419bea83ac722f5b3c9c50b87b4e67325f3e6f72e4ce01033",
+      "split/scaffold/valid.csv.gz": "09cf674d1133da7134154048b03b78b6d6dc32b571000e8ecb48d83c5bb6ed3a",
+      "split/scaffold/test.csv.gz": "2f6ead1a3c5a50cda6ef7b73fe02242f8fa6a4700065bf1ec5deb6e4ca48ca1e"
+    }
+  },
+  "ESOL": {
+    "archive": "4fa44ee7d00a91bad582aea313ca78445a8282f041de71b18859f06b0a4eab44",
+    "files": {
+      "mapping/mol.csv.gz": "9d35028b2adf47376c1a74d89bb1f21aa584605d17eca8193b37b0c88ef2515d",
+      "split/scaffold/train.csv.gz": "07a08a743001b8faa61ffb62130ac60e4f89355912fd798da7a471e233cb5d1b",
+      "split/scaffold/valid.csv.gz": "fc4ddf102e27ab6436128e151dc1e83c9f2cf2be3e8c4007543dcf97bd13ff53",
+      "split/scaffold/test.csv.gz": "3a2367389a4d0f2d3cada1ba19d82c83edcb4db58bd564273b14b8a33749cde2"
+    }
+  },
+  "Freesolv": {
+    "archive": "926f7fa7980341a38e6e1e4da530e3156592bba3267289b8586119372ddea61d",
+    "files": {
+      "mapping/mol.csv.gz": "81d2ed64f4366ba1459e4cdb697c080b14e220b73074380ee968b35ed65e175d",
+      "split/scaffold/train.csv.gz": "6fbefde21d5380762445203528e5d8f4cee22b2ca57c40047a679c5528f48e83",
+      "split/scaffold/valid.csv.gz": "b5c18ff6c6974d6da6f3567ba4eebc9c66f5670b93ea12e0a7bb4f6b82c16bda",
+      "split/scaffold/test.csv.gz": "03bd483c8c2b4997aa560dd9e2c201faacb1768fb6411df7cfc5b96959e73a6d"
+    }
+  },
+  "Lipophilicity": {
+    "archive": "c58d285a55af5d383483a8c9167030e2beea94041ddbf69c39d2a193548a25d0",
+    "files": {
+      "mapping/mol.csv.gz": "cea08e32a81216ba8093850ee43f3e854d7f1cda33e5ba70ca8819dad1bf361e",
+      "split/scaffold/train.csv.gz": "427fbcbc7eb20f07b1ee958e7aa047d401dd27c06d2e9a65dcc4e6b29cc54026",
+      "split/scaffold/valid.csv.gz": "0a42d137aafcf2350f61028cf008e99443e43e2fdf4038ba4068f71d6850f8e1",
+      "split/scaffold/test.csv.gz": "409b593b2927da0aca91bba1b19e4385e7e46636f0890df3d023540fead857d1"
+    }
+  }
+}
